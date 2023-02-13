@@ -77,6 +77,7 @@
     
 
 ![GRU, LastQuery 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/63255d11-ec18-48fc-b531-af133e78e4cc/output.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044429Z&X-Amz-Expires=86400&X-Amz-Signature=9962a3f3ad56795bcae8a02c0f1b83313dece3214804e356b709bbbba950f617&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22output.png%22&x-id=GetObject)
+
         GRU, LastQuery 성능 비교
 
 2. **그래프 모델**
@@ -87,6 +88,7 @@
         validation set의 크기 (유저별 마지막 한 문제에서 세 문제) , 임베딩 layer 개수 (1-5), 임베딩 dimension 사이즈 (64, 128, 256) 등을 바꾸어 보며 성능을 테스트 했다.
         
         ![LightGCN 레이어별 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/852b6d88-43ef-41b1-a310-b92468c7404b/output1.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044511Z&X-Amz-Expires=86400&X-Amz-Signature=4e64f2cfeb9914fae81c8e5ef7977d4efa9ec77661eae9b61b5ba2cefe6a2cf3&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22output1.png%22&x-id=GetObject)
+
         LightGCN 레이어별 성능 비교
         
         - Public 과 private 지표 들을 모두 고려했을 때, 임베딩 layer가 3일 때의 LightGCN 모델이 가장 성능이 높았다.
@@ -118,7 +120,6 @@
     - 최종 스코어가 가장 높았던 모델의 경우 EDA feature는 문항과 시험지 ID를 모두 제거하는 대신 난이도, 정답률 등 특징을 적절히 설명할 만한 정보만을 활용했으며, 이전에 만들었던 파생변수 중 feature Importance가 높았던 몇 개의 변수들만 적용하였다.
         
         ![CatBoost 모델 AUC 스코어](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/550717c6-32f6-4e6d-880f-c5c6d612f4af/%EC%BA%A3%EB%B6%80%EC%8A%A4%ED%8A%B8.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044617Z&X-Amz-Expires=86400&X-Amz-Signature=71dfbae04306af3e03f664f06671c16ec7295e5da9f085f62018b1d76ac44203&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BA%25A3%25EB%25B6%2580%25EC%258A%25A4%25ED%258A%25B8.png%22&x-id=GetObject)
-        
 
         CatBoost 모델 AUC 스코어
         
@@ -128,7 +129,8 @@
     - Sweep을 활용하여 파라미터 튜닝을 하면서 진행하였고, 이 중 feature importance가 고른 편에 속하는 모델들이 과적합 등의 문제가 발생하지 않았다고 판단하고 이를 제출하였다.
         
         ![Lightgbm 튜닝 별 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/02687161-18e3-4ee5-92dc-41b4b80ba9ae/lgbm.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044634Z&X-Amz-Expires=86400&X-Amz-Signature=82d03c5072003948481449e084bb82b26bf573f3da5780bb376c1fb8ec86ca9b&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22lgbm.png%22&x-id=GetObject)
-        Lightgbm 튜닝 별 성능 비교
+        
+    Lightgbm 튜닝 별 성능 비교
         
         수치형 feature를 많이 활용하지 않고, 튜닝을 적게 한 LightGBM은 리더보드에서 효과적인 지표를 보여주지 않았다. 정확도 또한 크게 떨어진 것을 확인할 수 있었다.
         
