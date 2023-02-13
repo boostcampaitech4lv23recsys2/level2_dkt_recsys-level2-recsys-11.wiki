@@ -13,9 +13,8 @@
 - 유저별 혹은 아이템별(문제, 시험, 풀이 시간) 특징을 이용해 새로운 파생변수를 제작하였다.
     
 ![유저의 평균 정답률 EDA 그래프](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d20165d0-4099-431c-8529-c004f9bf1e19/image_%282%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T043516Z&X-Amz-Expires=86400&X-Amz-Signature=d83cc86ba05ad8ad03bd68eb82c98e58254ee1b67fd1731395455a14e2ef6d22&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22image%2520%282%29.png%22&x-id=GetObject)
-    
     유저의 평균 정답률 EDA 그래프
-    
+
     1. 유저별 / 문제별 / 시험지별 / 태그별 평균 정답률 (+ 일정 범위로 binning한 범주형 변수들)
     2. 문제를 풀었던 요일별 평균 정답률, 월별 평균 정답률
     3. 테스트별 문항 갯수
