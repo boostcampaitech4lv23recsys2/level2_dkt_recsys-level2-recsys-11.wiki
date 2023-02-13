@@ -78,6 +78,8 @@
 
     GRU, LastQuery 성능 비교
 
+
+
 2. **그래프 모델**
 - LightGCN
     - 추천시스템 분야 최초로 그래프 신경망을 사용한 NGCF 모델에서 경량화와 성능 향상을 달성한 모델로 torch.geometric 라이브러리를 활용하였다.
@@ -98,6 +100,8 @@
         Positive interaction 들만을 interaction으로 간주하여 adjacency matrix를 생성하도록 하였다. Negative Sampling에서 negative interaction이 일어난 테스트 문제들을 우선적으로 뽑아오고 주어진 negative sampling 개수보다 적은 경우에만 random negative sampling을 진행하였다.
         
     - 기존 논문에서 사용한 top-k 유사도 들을 이용해 recall을 계산하는 방식에서, validation set 유저와 문제 정답여부들을 유사도 측정값들과 비교해 AUC를 계산하도록 수정하였다.
+
+
 
 3. **부스팅 모델**
     
