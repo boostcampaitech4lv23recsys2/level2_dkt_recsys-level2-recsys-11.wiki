@@ -70,7 +70,7 @@
         
         ![Last Query 모델 도식화](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7d397fac-4a10-4162-a78c-16fca0a5aea7/%EB%9D%BC%EC%8A%A4%ED%8A%B8_%EC%BF%BC%EB%A6%AC.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T043946Z&X-Amz-Expires=86400&X-Amz-Signature=b2085725aa759984819e6634f8fbb0a3d6ccf1a73f9c0863bacd6db1d16882cc&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EB%259D%25BC%25EC%258A%25A4%25ED%258A%25B8%2520%25EC%25BF%25BC%25EB%25A6%25AC.jpg%22&x-id=GetObject)
        
-Last Query 모델 도식화
+        Last Query 모델 도식화
         
 - 두 모델의 성능 평가는 다음과 같으며, LastQuery 모델이 우위를 보였다.
     
@@ -119,6 +119,7 @@ Last Query 모델 도식화
         
         ![CatBoost 모델 AUC 스코어](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/550717c6-32f6-4e6d-880f-c5c6d612f4af/%EC%BA%A3%EB%B6%80%EC%8A%A4%ED%8A%B8.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044617Z&X-Amz-Expires=86400&X-Amz-Signature=71dfbae04306af3e03f664f06671c16ec7295e5da9f085f62018b1d76ac44203&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BA%25A3%25EB%25B6%2580%25EC%258A%25A4%25ED%258A%25B8.png%22&x-id=GetObject)
         
+
         CatBoost 모델 AUC 스코어
         
 - LightGBM
