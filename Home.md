@@ -14,7 +14,6 @@
     
 ![유저의 평균 정답률 EDA 그래프](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/d20165d0-4099-431c-8529-c004f9bf1e19/image_%282%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T043516Z&X-Amz-Expires=86400&X-Amz-Signature=d83cc86ba05ad8ad03bd68eb82c98e58254ee1b67fd1731395455a14e2ef6d22&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22image%2520%282%29.png%22&x-id=GetObject)
 
-
 유저의 평균 정답률 EDA 그래프
 
     1. 유저별 / 문제별 / 시험지별 / 태그별 평균 정답률 (+ 일정 범위로 binning한 범주형 변수들)
@@ -70,7 +69,8 @@
          
         
         ![Last Query 모델 도식화](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/7d397fac-4a10-4162-a78c-16fca0a5aea7/%EB%9D%BC%EC%8A%A4%ED%8A%B8_%EC%BF%BC%EB%A6%AC.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T043946Z&X-Amz-Expires=86400&X-Amz-Signature=b2085725aa759984819e6634f8fbb0a3d6ccf1a73f9c0863bacd6db1d16882cc&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EB%259D%25BC%25EC%258A%25A4%25ED%258A%25B8%2520%25EC%25BF%25BC%25EB%25A6%25AC.jpg%22&x-id=GetObject)
-       Last Query 모델 도식화
+       
+Last Query 모델 도식화
         
 - 두 모델의 성능 평가는 다음과 같으며, LastQuery 모델이 우위를 보였다.
     
