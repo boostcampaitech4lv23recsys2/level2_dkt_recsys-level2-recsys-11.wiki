@@ -76,7 +76,7 @@
     
     
 
-![GRU, LastQuery 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/63255d11-ec18-48fc-b531-af133e78e4cc/output.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044429Z&X-Amz-Expires=86400&X-Amz-Signature=9962a3f3ad56795bcae8a02c0f1b83313dece3214804e356b709bbbba950f617&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22output.png%22&x-id=GetObject)
+        ![GRU, LastQuery 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/63255d11-ec18-48fc-b531-af133e78e4cc/output.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044429Z&X-Amz-Expires=86400&X-Amz-Signature=9962a3f3ad56795bcae8a02c0f1b83313dece3214804e356b709bbbba950f617&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22output.png%22&x-id=GetObject)
 
         GRU, LastQuery 성능 비교
 
@@ -121,7 +121,7 @@
         
         ![CatBoost 모델 AUC 스코어](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/550717c6-32f6-4e6d-880f-c5c6d612f4af/%EC%BA%A3%EB%B6%80%EC%8A%A4%ED%8A%B8.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044617Z&X-Amz-Expires=86400&X-Amz-Signature=71dfbae04306af3e03f664f06671c16ec7295e5da9f085f62018b1d76ac44203&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22%25EC%25BA%25A3%25EB%25B6%2580%25EC%258A%25A4%25ED%258A%25B8.png%22&x-id=GetObject)
 
-    CatBoost 모델 AUC 스코어
+        CatBoost 모델 AUC 스코어
         
 - LightGBM
     - Public score에서 catboost 모델은 로컬 valid set과 지표가 일치하지 않는 문제가 있었다. 이에 다른 부스팅 모델인 LightGBM 모델 역시 시도하였다.
@@ -130,7 +130,7 @@
         
         ![Lightgbm 튜닝 별 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/02687161-18e3-4ee5-92dc-41b4b80ba9ae/lgbm.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044634Z&X-Amz-Expires=86400&X-Amz-Signature=82d03c5072003948481449e084bb82b26bf573f3da5780bb376c1fb8ec86ca9b&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22lgbm.png%22&x-id=GetObject)
         
-    Lightgbm 튜닝 별 성능 비교
+        Lightgbm 튜닝 별 성능 비교
         
     수치형 feature를 많이 활용하지 않고, 튜닝을 적게 한 LightGBM은 리더보드에서 효과적인 지표를 보여주지 않았다. 정확도 또한 크게 떨어진 것을 확인할 수 있었다.
         
