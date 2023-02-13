@@ -47,4 +47,6 @@
     2. train data와 test data에 담긴 모든 유저의 정보를 활용하여, 각 유저들이 마지막으로 푼 문제 정보들을 새로운 valid data로 사용하는 전략
     3. train data의 유저들이 마지막으로 푼 문제들을 valid data로 사용하는 전략 -- 이 방법은 시계열 형태를 다루지 않는 그래프 및 부스팅 모델에 한정하였다.
 
+### 3. Modeling
+
 [사용 모델](https://github.com/boostcampaitech4lv23recsys2/level2_dkt_recsys-level2-recsys-11/wiki/%EC%82%AC%EC%9A%A9-%EB%AA%A8%EB%8D%B8)
