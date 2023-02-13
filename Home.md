@@ -22,7 +22,8 @@
     4. 유저의 푼 문항 개수별 정답률
         
 ![유저의 푼 문항 개수별 정답률](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/006519f5-1f27-4a49-9fc2-10a64f33c12c/image_%281%29.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T043338Z&X-Amz-Expires=86400&X-Amz-Signature=41473a7949d5b1fb2ba948bf6177885ffa2dbb682f488943ebcc96943570f373&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22image%2520%281%29.png%22&x-id=GetObject)
-       유저의 푼 문항 개수별 정답률
+       
+유저의 푼 문항 개수별 정답률
         
     5. Elo 기법을 통한 문항별 / 태그별 / 시험별 난이도
     6. 문제 풀이에 걸린 시간 계산 (다음 문제 풀이 시작 시간 - 현재 문제 풀이 시작 시간)
