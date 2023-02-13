@@ -73,8 +73,6 @@
         Last Query 모델 도식화
         
 - 두 모델의 성능 평가는 다음과 같으며, LastQuery 모델이 우위를 보였다.
-    
-    
 
         ![GRU, LastQuery 성능 비교](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/63255d11-ec18-48fc-b531-af133e78e4cc/output.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20230213%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20230213T044429Z&X-Amz-Expires=86400&X-Amz-Signature=9962a3f3ad56795bcae8a02c0f1b83313dece3214804e356b709bbbba950f617&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22output.png%22&x-id=GetObject)
 
